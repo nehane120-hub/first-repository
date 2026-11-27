@@ -1,0 +1,21 @@
+{
+  "name": "first-repository",
+  "version": "1.0.0",
+  "description": "My first CI/CD practical using GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nehane120-hub/first-repository.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nehane120-hub/first-repository/issues"
+  },
+  "homepage": "https://github.com/nehane120-hub/first-repository#readme"
+}

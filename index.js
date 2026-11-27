@@ -1,0 +1,1 @@
+console.log("Hello! My first CI/CD practical is working.");
